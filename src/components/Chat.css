@@ -1,0 +1,94 @@
+* {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.chat-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.chat-container h1 {
+    text-align: center;
+    color: white;
+    background: linear-gradient(to right, rgb(55, 8, 88), rgb(88, 67, 70), rgb(75, 3, 75));
+    padding: 10px 0;
+    flex-shrink: 0;
+}
+
+.inputs {
+    display: flex;
+    background-color: #fff;
+    border-top: 1px solid #ddd;
+    height: 7%;
+    flex-shrink: 0;
+}
+
+.inputs input {
+    flex: 1;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+    background: linear-gradient(to right, rgb(43, 43, 43), rgb(82, 82, 82));
+    color: white;
+    font-size: 20px;
+    padding-left: 20px;
+}
+
+.inputs input::placeholder {
+    color: rgb(255, 255, 255);
+    padding: 10px;
+}
+
+.inputs input::value {
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+}
+
+.send-icon {
+    width: 80px;
+    height: 80px;
+    cursor: pointer;
+    padding: 10px;
+    background: linear-gradient(to right, rgb(55, 8, 88), rgb(88, 67, 70), rgb(75, 3, 75));
+    transition: 0.3s;
+}
+.msg-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    background: linear-gradient(to right, indigo, pink, purple);
+    color: white;
+    width: 100%;
+    flex: 1;
+    overflow-y: auto;
+}
+
+.msg-container .msgs {
+    margin: 40px;
+    padding: 10px;
+    font-size: 30px;
+    background: linear-gradient(to right, rgb(137, 255, 137), rgb(0, 230, 69));
+    border-radius: 10px 0;
+    width: fit-content;
+    color: black;
+}
+
+.msg-container .msg-box {
+    display: flex;
+    align-items: center;
+}
+
+.msg-container .msg-box img {
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+}
+
+.msg-container .msg-box:first-child {
+    margin-top: auto;
+}
